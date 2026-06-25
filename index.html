@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Ma Gallerie</h1>
+
+    <button id="themeToggle">
+        🌙
+    </button>
+</header>
+
+<main class="gallery">
+
+    <div class="product-card"
+         data-gallery="produit1">
+
+        <img src="IMAGE/MOTO/moto.jpg"
+             alt="Produit 1"
+             class="product-image">
+
+        <h3>Moto,</h3>
+        <p>Perchée dans une broussaille</p>
+ 
+    </div>
+
+    <div class="product-card"
+         data-gallery="produit2">
+
+        <img src="IMAGE/ORDINATEUR/ordinateur.png"
+             alt="Ordinateur"
+             class="product-image">
+
+        <h3>HP,</h3>
+        <p>15 pouces, 500 GB , 12 G de ram, proceseur 2.1</p>
+    </div>
+
+    <div class="product-card"
+         data-gallery="produit3">
+
+        <img src="IMAGE/VOITURE/voiture.jpg"
+             alt="Produit 3"
+             class="product-image">
+
+        <h3>Produit 3</h3>
+        <p>Description produit</p>
+    </div>
+
+    <div class="product-card"
+         data-gallery="produit4">
+
+        <img src="IMAGE/VOITURE2/voiture2.jpg"
+             alt="Produit 4"
+             class="product-image">
+
+        <h3>Produit 4</h3>
+        <p>Description produit</p>
+    </div>
+
+</main>
+
+<button id="moreArticlesBtn" class="more-articles-btn">
+    Voir mes autres articles ➜
+</button>
+
+<div id="thankYouMessage" class="thank-you-message">
+    <div class="thank-you-content">
+        <div class="emoji">😊</div>
+        <p>Merci de vous intéresser à ma galerie !</p>
+    </div>
+</div>
+
+<!-- Fenêtre Galerie -->
+
+<div id="lightbox">
+
+    <span id="closeBtn">&times;</span>
+
+    <div id="galleryContainer"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
